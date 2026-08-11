@@ -3,7 +3,8 @@ This is the GitHub page for the Speed Tuning project. For the project's main pag
 
 Project Page: [https://daivdyuan.github.io/speed-tuning/](https://daivdyuan.github.io/speed-tuning/)
 
-Project Codebase: [https://github.com/DaivdYuan/SpeedTuning/tree/main](https://github.com/DaivdYuan/SpeedTuning/tree/main)
+Project Codebase: [https://github.com/DaivdYuan/SpeedTuning](https://github.com/DaivdYuan/SpeedTuning)
+
+arXiv: [https://arxiv.org/abs/2608.09138](https://arxiv.org/abs/2608.09138)
 
 ###### This page uses the academic paper project page template.
-
